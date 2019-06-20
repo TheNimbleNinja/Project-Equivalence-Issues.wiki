@@ -1,6 +1,6 @@
 there are many differnt world types that can be played in project equivalence!
 
-## World Presets
+### World Presets
 
 # platform Start
 
